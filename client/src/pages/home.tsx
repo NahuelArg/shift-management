@@ -12,12 +12,15 @@ const features = [
 
 const TICKER_ITEMS = [
   'Gestión de turnos', 'Empleados', 'Métricas', 'Reservas en línea',
-  'Notificaciones', 'Control de horarios', 'Multi-negocio', 'Panel de empleado',
+  'Zonas horarias', 'Control de horarios', 'Multi-negocio', 'Panel de empleado',
 ];
 
+// Solo cifras verificables en el repo: una landing de portfolio la leen
+// reclutadores, y una métrica inventada (vanity metric) resta credibilidad
+// a todo lo demás. Si cambian los tests o los roles, actualizar aquí.
 const STATS = [
-  { value: '+200', label: 'Negocios activos' },
-  { value: '4',    label: 'Roles diferenciados' },
+  { value: '220+', label: 'Tests automatizados' },
+  { value: '3',    label: 'Roles diferenciados' },
   { value: '24',   label: 'Issues resueltos' },
   { value: '100%', label: 'TypeScript' },
 ];
@@ -42,7 +45,7 @@ const ROLES: Record<string, { label: string; color: string; bg: string; dot: str
     color: 'text-warning',
     bg: 'bg-warning/10 border-warning/30',
     dot: 'bg-warning',
-    features: ['Reservar en 3 pasos', 'Ver próximos turnos', 'Historial de reservas', 'Cancelar turnos', 'Notificaciones'],
+    features: ['Reservar en 3 pasos', 'Ver próximos turnos', 'Historial de reservas', 'Cancelar turnos'],
   },
 };
 
